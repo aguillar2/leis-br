@@ -1,0 +1,300 @@
+[
+ {
+  "id": "cf",
+  "apelido": "CF/88",
+  "titulo": "Constituição da República Federativa do Brasil de 1988",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-constituicao-1988-10-05.md",
+   "ctresb/leis": "constituicao.md"
+  }
+ },
+ {
+  "id": "cc",
+  "apelido": "Código Civil",
+  "titulo": "Lei nº 10.406, de 10 de janeiro de 2002",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-2002-01-10-10406.md",
+   "ctresb/leis": "federal/leis-ordinarias/2002/lei-10406-2002-01-10.md"
+  }
+ },
+ {
+  "id": "cpc",
+  "apelido": "CPC",
+  "titulo": "Lei nº 13.105, de 16 de março de 2015",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-2015-03-16-13105.md",
+   "ctresb/leis": "federal/leis-ordinarias/2015/lei-13105-2015-03-16.md"
+  }
+ },
+ {
+  "id": "cp",
+  "apelido": "Código Penal",
+  "titulo": "Decreto-Lei nº 2.848, de 7 de dezembro de 1940",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-decreto-lei-1940-12-07-2848.md",
+   "ctresb/leis": "federal/decretos-lei/1940/del-2848-1940-12-07.md"
+  }
+ },
+ {
+  "id": "cpp",
+  "apelido": "CPP",
+  "titulo": "Decreto-Lei nº 3.689, de 3 de outubro de 1941",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-decreto-lei-1941-10-03-3689.md",
+   "ctresb/leis": "federal/decretos-lei/1941/del-3689-1941-10-03.md"
+  }
+ },
+ {
+  "id": "lep",
+  "apelido": "LEP",
+  "titulo": "Lei nº 7.210, de 11 de julho de 1984",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-1984-07-11-7210.md",
+   "ctresb/leis": "federal/leis-ordinarias/1984/lei-7210-1984-07-11.md"
+  }
+ },
+ {
+  "id": "cdc",
+  "apelido": "CDC",
+  "titulo": "Lei nº 8.078, de 11 de setembro de 1990",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-1990-09-11-8078.md",
+   "ctresb/leis": "federal/leis-ordinarias/1990/lei-8078-1990-09-11.md"
+  }
+ },
+ {
+  "id": "eca",
+  "apelido": "ECA",
+  "titulo": "Lei nº 8.069, de 13 de julho de 1990",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-1990-07-13-8069.md",
+   "ctresb/leis": "federal/leis-ordinarias/1990/lei-8069-1990-07-13.md"
+  }
+ },
+ {
+  "id": "lmp",
+  "apelido": "Lei Maria da Penha",
+  "titulo": "Lei nº 11.340, de 7 de agosto de 2006",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-2006-08-07-11340.md",
+   "ctresb/leis": "federal/leis-ordinarias/2006/lei-11340-2006-08-07.md"
+  }
+ },
+ {
+  "id": "alimentos",
+  "apelido": "Lei de Alimentos",
+  "titulo": "Lei nº 5.478, de 25 de julho de 1968",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/l5478.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-1968-07-25-5478.md",
+   "ctresb/leis": "federal/leis-ordinarias/1968/lei-5478-1968-07-25.md"
+  }
+ },
+ {
+  "id": "alimentos-gravidicos",
+  "apelido": "Alimentos gravídicos",
+  "titulo": "Lei nº 11.804, de 5 de novembro de 2008",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11804.htm",
+  "arquivos": {
+   "ctresb/leis": "federal/leis-ordinarias/2008/lei-11804-2008-11-05.md"
+  }
+ },
+ {
+  "id": "alienacao-parental",
+  "apelido": "Alienação parental",
+  "titulo": "Lei nº 12.318, de 26 de agosto de 2010",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-2010-08-26-12318.md",
+   "ctresb/leis": "federal/leis-ordinarias/2010/lei-12318-2010-08-26.md"
+  }
+ },
+ {
+  "id": "paternidade",
+  "apelido": "Investigação de paternidade",
+  "titulo": "Lei nº 8.560, de 29 de dezembro de 1992",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/l8560.htm",
+  "arquivos": {
+   "ctresb/leis": "federal/leis-ordinarias/1992/lei-8560-1992-12-29.md"
+  }
+ },
+ {
+  "id": "jec",
+  "apelido": "Juizados Especiais",
+  "titulo": "Lei nº 9.099, de 26 de setembro de 1995",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-1995-09-26-9099.md",
+   "ctresb/leis": "federal/leis-ordinarias/1995/lei-9099-1995-09-26.md"
+  }
+ },
+ {
+  "id": "bem-de-familia",
+  "apelido": "Bem de família",
+  "titulo": "Lei nº 8.009, de 29 de março de 1990",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/l8009.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-1990-03-29-8009.md",
+   "ctresb/leis": "federal/leis-ordinarias/1990/lei-8009-1990-03-29.md"
+  }
+ },
+ {
+  "id": "lindb",
+  "apelido": "LINDB",
+  "titulo": "Decreto-Lei nº 4.657, de 4 de setembro de 1942",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-decreto-lei-1942-09-04-4657.md",
+   "ctresb/leis": "federal/decretos-lei/1942/del-4657-1942-09-04.md"
+  }
+ },
+ {
+  "id": "clt",
+  "apelido": "CLT",
+  "titulo": "Decreto-Lei nº 5.452, de 1º de maio de 1943",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-decreto-lei-1943-05-01-5452.md",
+   "ctresb/leis": "federal/decretos-lei/1943/del-5452-1943-05-01.md"
+  }
+ },
+ {
+  "id": "drogas",
+  "apelido": "Lei de Drogas",
+  "titulo": "Lei nº 11.343, de 23 de agosto de 2006",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-2006-08-23-11343.md",
+   "ctresb/leis": "federal/leis-ordinarias/2006/lei-11343-2006-08-23.md"
+  }
+ },
+ {
+  "id": "desarmamento",
+  "apelido": "Estatuto do Desarmamento",
+  "titulo": "Lei nº 10.826, de 22 de dezembro de 2003",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-2003-12-22-10826.md",
+   "ctresb/leis": "federal/leis-ordinarias/2003/lei-10826-2003-12-22.md"
+  }
+ },
+ {
+  "id": "hediondos",
+  "apelido": "Crimes hediondos",
+  "titulo": "Lei nº 8.072, de 25 de julho de 1990",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-1990-07-25-8072.md",
+   "ctresb/leis": "federal/leis-ordinarias/1990/lei-8072-1990-07-25.md"
+  }
+ },
+ {
+  "id": "abuso-autoridade",
+  "apelido": "Abuso de autoridade",
+  "titulo": "Lei nº 13.869, de 5 de setembro de 2019",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-2019-09-05-13869.md",
+   "ctresb/leis": "federal/leis-ordinarias/2019/lei-13869-2019-09-05.md"
+  }
+ },
+ {
+  "id": "oab",
+  "apelido": "Estatuto da Advocacia",
+  "titulo": "Lei nº 8.906, de 4 de julho de 1994",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/l8906.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-1994-07-04-8906.md",
+   "ctresb/leis": "federal/leis-ordinarias/1994/lei-8906-1994-07-04.md"
+  }
+ },
+ {
+  "id": "lgpd",
+  "apelido": "LGPD",
+  "titulo": "Lei nº 13.709, de 14 de agosto de 2018",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-2018-08-14-13709.md",
+   "ctresb/leis": "federal/leis-ordinarias/2018/lei-13709-2018-08-14.md"
+  }
+ },
+ {
+  "id": "marco-civil",
+  "apelido": "Marco Civil da Internet",
+  "titulo": "Lei nº 12.965, de 23 de abril de 2014",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-2014-04-23-12965.md",
+   "ctresb/leis": "federal/leis-ordinarias/2014/lei-12965-2014-04-23.md"
+  }
+ },
+ {
+  "id": "planos-saude",
+  "apelido": "Planos de saúde",
+  "titulo": "Lei nº 9.656, de 3 de junho de 1998",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-1998-06-03-9656.md",
+   "ctresb/leis": "federal/leis-ordinarias/1998/lei-9656-1998-06-03.md"
+  }
+ },
+ {
+  "id": "idoso",
+  "apelido": "Estatuto da Pessoa Idosa",
+  "titulo": "Lei nº 10.741, de 1º de outubro de 2003",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-2003-10-01-10741.md",
+   "ctresb/leis": "federal/leis-ordinarias/2003/lei-10741-2003-10-01.md"
+  }
+ },
+ {
+  "id": "pcd",
+  "apelido": "Estatuto da Pessoa com Deficiência",
+  "titulo": "Lei nº 13.146, de 6 de julho de 2015",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-2015-07-06-13146.md",
+   "ctresb/leis": "federal/leis-ordinarias/2015/lei-13146-2015-07-06.md"
+  }
+ },
+ {
+  "id": "locacao",
+  "apelido": "Lei do Inquilinato",
+  "titulo": "Lei nº 8.245, de 18 de outubro de 1991",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-1991-10-18-8245.md",
+   "ctresb/leis": "federal/leis-ordinarias/1991/lei-8245-1991-10-18.md"
+  }
+ },
+ {
+  "id": "registros-publicos",
+  "apelido": "Registros Públicos",
+  "titulo": "Lei nº 6.015, de 31 de dezembro de 1973",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-1973-12-31-6015.md",
+   "ctresb/leis": "federal/leis-ordinarias/1973/lei-6015-1973-12-31.md"
+  }
+ },
+ {
+  "id": "pacote-anticrime",
+  "apelido": "Pacote Anticrime",
+  "titulo": "Lei nº 13.964, de 24 de dezembro de 2019",
+  "oficial": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13964.htm",
+  "arquivos": {
+   "minutei-ai/leis": "federal/br-federal-lei-2019-12-24-13964.md",
+   "ctresb/leis": "federal/leis-ordinarias/2019/lei-13964-2019-12-24.md"
+  }
+ }
+]

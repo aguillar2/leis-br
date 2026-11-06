@@ -1,0 +1,36 @@
+name: Atualizar normas
+
+on:
+  schedule:
+    - cron: "17 9 * * 1"   # toda segunda, 06:17 em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Baixa so os arquivos do nucleo dos acervos de origem, limpa e roda as provas.
+      # Se alguma prova falhar, o passo falha, nada e publicado e o GitHub avisa por e-mail.
+      - name: Montar e provar
+        run: python3 scripts/montar.py --remoto
+
+      - name: Publicar se mudou
+        run: |
+          git config user.name "leis-br robo"
+          git config user.email "actions@users.noreply.github.com"
+          git add normas relatorio-montagem.json
+          if git diff --cached --quiet -- normas; then
+            echo "Nenhuma norma mudou."
+            exit 0
+          fi
+          git commit -m "Atualiza normas ($(date -u +%F))"
+          git push
