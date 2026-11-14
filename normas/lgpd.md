@@ -3,28 +3,18 @@ titulo: "Lei nº 13.709, de 14 de agosto de 2018"
 apelido: "LGPD"
 versao: "texto vigente (revogados removidos; notas de alteracao mantidas)"
 fonte_acervo: "minutei-ai/leis"
-fonte_arquivo: "https://github.com/minutei-ai/leis/blob/HEAD/federal/br-federal-lei-2018-08-14-13709.md"
+fonte_arquivo: "https://github.com/minutei-ai/leis/blob/HEAD/federal/edicoes/br-federal-lei-2018-08-14-13709-consolidada.md"
 fonte_oficial: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
 data_e_commit: "ver relatorio-montagem.json"
-provas_de_atualizacao: "nenhuma definida"
+provas_de_atualizacao: "1/1"
 aviso: "Texto informativo. Confira a vigencia na fonte oficial antes de citar em peca."
 ---
-
-<!-- nota-edicao:inicio -->
-
-> **Edição histórica — não é a edição consolidada.** Este arquivo preserva, sem alterações de corpo, a redação da Lei nº 13.709/2018 (LGPD) que já estava no acervo (SHA-256 do corpo preservado abaixo). A fonte oficial e a data de captura desse texto não foram registradas (`desconhecido` no cabeçalho). Ele **não** incorpora as alterações da Medida Provisória nº 1.317/2025 convertida na Lei nº 15.352/2026.
->
-> **Alerta por dispositivo (recuperação desta edição):** art. 5º, VIII; art. 5º, XIX; título do Capítulo IX; título da Seção I do Capítulo IX; art. 55-A, caput; art. 55-C, V-A/V-B/VI — nesta edição ainda figuram redações anteriores (ex.: “Autoridade Nacional de Proteção de Dados”), enquanto a edição consolidada e a Lei nº 15.352/2026 trazem “Agência Nacional de Proteção de Dados” nos dispositivos que a fonte alterou. Não se renomeia mecanicamente toda ocorrência de “Autoridade”/“autoridade nacional”: a fonte mantém “autoridade nacional” no art. 5º, XIX, e a modificadora ainda usa “Autoridade Nacional de Proteção de Dados” em dispositivos transitórios (ex.: arts. 15 e 15, parágrafo único, da Lei 15.352).
->
-> A edição consolidada, conferida integralmente contra a Câmara (norma atualizada) e reconciliada com o Planalto, está em `edicoes/br-federal-lei-2018-08-14-13709-consolidada.md`. A Lei modificadora já publicada no acervo é `../br-federal-lei-2026-02-25-15352.md`. A presença deste arquivo não indica vigência.
-
-<!-- nota-edicao:fim -->
 
 CÂMARA DOS DEPUTADOS
 
 Centro de Documentação e Informação
 
-LEI Nº 13.709, DE 14 DE AGOSTO DE 2018
+# LEI Nº 13.709, DE 14 DE AGOSTO DE 2018
 
 Lei Geral de Proteção de Dados Pessoais (LGPD) (Ementa com redação dada pela Lei nº 13.853, de 8/7/2019)
 
@@ -114,7 +104,7 @@ VI - controlador: pessoa natural ou jurídica, de direito público ou privado, a
 
 VII - operador: pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador;
 
-VIII - encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD); (Inciso com redação dada pela Medida Provisória nº 869, de 27/12/2018, convertida na Lei nº 13.853, de 8/7/2019)
+VIII - encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Agência Nacional de Proteção de Dados (ANPD); (Inciso com redação dada pela Medida Provisória nº 1.317, de 17/9/2025, convertida na Lei nº 15.352, de 25/2/2026)
 
 IX - agentes de tratamento: o controlador e o operador;
 
@@ -134,9 +124,9 @@ XVI - uso compartilhado de dados: comunicação, difusão, transferência intern
 
 XVII - relatório de impacto à proteção de dados pessoais: documentação do controlador que contém a descrição dos processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, bem como medidas, salvaguardas e mecanismos de mitigação de risco;
 
-XVIII - órgão de pesquisa: órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter histórico, científico, tecnológico ou estatístico; e  (Inciso com redação dada pela Medida Provisória nº 869, de 27/12/2018, convertida na Lei nº 13.853, de 8/7/2019)
+XVIII - órgão de pesquisa: órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter histórico, científico, tecnológico ou estatístico; e (Inciso com redação dada pela Medida Provisória nº 869, de 27/12/2018, convertida na Lei nº 13.853, de 8/7/2019)
 
-XIX - autoridade nacional: órgão da administração pública responsável por zelar, implementar e fiscalizar o cumprimento desta Lei em todo o território nacional. (Inciso com redação dada pela Lei nº 13.853, de 8/7/2019)
+XIX - autoridade nacional: entidade da administração pública responsável por zelar, implementar e fiscalizar o cumprimento desta Lei em todo o território nacional. (Inciso com redação dada pela Medida Provisória nº 1.317, de 17/9/2025, convertida na Lei nº 15.352, de 25/2/2026)
 
 Art. 6º As atividades de tratamento de dados pessoais deverão observar a boa-fé e os seguintes princípios:
 
@@ -202,7 +192,7 @@ X - para a proteção do crédito, inclusive quanto ao disposto na legislação 
 
 § 6º A eventual dispensa da exigência do consentimento não desobriga os agentes de tratamento das demais obrigações previstas nesta Lei, especialmente da observância dos princípios gerais e da garantia dos direitos do titular.
 
-§ 7º O tratamento posterior dos dados pessoais a que se referem os §§ 3º e 4º deste artigo poderá ser realizado para novas finalidades, desde que observados os propósitos legítimos e específicos para o novo tratamento e a preservação dos direitos do titular, assim como os fundamentos e os princípios previstos nesta Lei.  (Parágrafo acrescido pela Lei nº 13.853, de 8/7/2019)
+§ 7º O tratamento posterior dos dados pessoais a que se referem os §§ 3º e 4º deste artigo poderá ser realizado para novas finalidades, desde que observados os propósitos legítimos e específicos para o novo tratamento e a preservação dos direitos do titular, assim como os fundamentos e os princípios previstos nesta Lei. (Parágrafo acrescido pela Lei nº 13.853, de 8/7/2019)
 
 Art. 8º O consentimento previsto no inciso I do art. 7º desta Lei deverá ser fornecido por escrito ou por outro meio que demonstre a manifestação de vontade do titular.
 
@@ -325,6 +315,12 @@ Art. 14. O tratamento de dados pessoais de crianças e de adolescentes deverá s
 § 5º O controlador deve realizar todos os esforços razoáveis para verificar que o consentimento a que se refere o § 1º deste artigo foi dado pelo responsável pela criança, consideradas as tecnologias disponíveis.
 
 § 6º As informações sobre o tratamento de dados referidas neste artigo deverão ser fornecidas de maneira simples, clara e acessível, consideradas as características físico-motoras, perceptivas, sensoriais, intelectuais e mentais do usuário, com uso de recursos audiovisuais quando adequado, de forma a proporcionar a informação necessária aos pais ou ao responsável legal e adequada ao entendimento da criança.
+
+Seção III-A
+
+(VETADA na Lei nº 15.134, de 6/5/2025)
+
+Art. 14-A. (VETADO na Lei nº 15.134, de 6/5/2025)
 
 Seção IV
 
@@ -748,7 +744,7 @@ X - suspensão parcial do funcionamento do banco de dados a que se refere a infr
 
 XI - suspensão do exercício da atividade de tratamento dos dados pessoais a que se refere a infração pelo período máximo de 6 (seis) meses, prorrogável por igual período; (Inciso acrescido pela Lei nº 13.853, de 8/7/2019, vetado pelo Presidente da República, mantido pelo Congresso Nacional e publicado no DOU de 20/12/2019)
 
-XII \- proibição parcial ou total do exercício de atividades relacionadas a tratamento de dados. (Inciso acrescido pela Lei nº 13.853, de 8/7/2019, vetado pelo Presidente da República, mantido pelo Congresso Nacional e publicado no DOU de 20/12/2019)
+XII - proibição parcial ou total do exercício de atividades relacionadas a tratamento de dados. (Inciso acrescido pela Lei nº 13.853, de 8/7/2019, vetado pelo Presidente da República, mantido pelo Congresso Nacional e publicado no DOU de 20/12/2019)
 
 § 1º As sanções serão aplicadas após procedimento administrativo que possibilite a oportunidade da ampla defesa, de forma gradativa, isolada ou cumulativa, de acordo com as peculiaridades do caso concreto e considerados os seguintes parâmetros e critérios:
 
@@ -776,6 +772,8 @@ XI - a proporcionalidade entre a gravidade da falta e a intensidade da sanção.
 
 § 2º O disposto neste artigo não substitui a aplicação de sanções administrativas, civis ou penais definidas na Lei nº 8.078, de 11 de setembro de 1990, e em legislação específica. (Parágrafo com redação dada pela Lei nº 13.853, de 8/7/2019)
 
+§ 2º-A. (VETADO na Lei nº 15.134, de 6/5/2025)
+
 § 3º O disposto nos incisos I, IV, V, VI, X, XI e XII do caput deste artigo poderá ser aplicado às entidades e aos órgãos públicos, sem prejuízo do disposto na Lei nº 8.112, de 11 de dezembro de 1990, na Lei nº 8.429, de 2 de junho de 1992, e na Lei nº 12.527, de 18 de novembro de 2011. (Parágrafo com redação dada pela Lei nº 13.853, de 8/7/2019, vetado pelo Presidente da República, mantido pelo Congresso Nacional e publicado no DOU de 20/12/2019)
 
 § 4º No cálculo do valor da multa de que trata o inciso II do caput deste artigo, a autoridade nacional poderá considerar o faturamento total da empresa ou grupo de empresas, quando não dispuser do valor do faturamento no ramo de atividade empresarial em que ocorreu a infração, definido pela autoridade nacional, ou quando o valor for apresentado de forma incompleta ou não for demonstrado de forma inequívoca e idônea.
@@ -802,19 +800,19 @@ Parágrafo único. A intimação da sanção de multa diária deverá conter, no
 
 CAPÍTULO IX
 
-DA AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS
+DA AGÊNCIA NACIONAL DE PROTEÇÃO DE DADOS E DO CONSELHO NACIONAL DE PROTEÇÃO DE DADOS PESSOAIS E DA PRIVACIDADE
 
-(ANPD) E DO CONSELHO NACIONAL DE PROTEÇÃO DE
-
-DADOS PESSOAIS E DA PRIVACIDADE
+(Capítulo com redação dada pela Medida Provisória nº 1.317, de 17/9/2025, convertida na Lei nº 15.352, de 25/2/2026)
 
 Seção I
 
-Da Autoridade Nacional de Proteção de Dados (ANPD)
+Da Agência Nacional de Proteção de Dados
+
+(Seção com redação dada pela Medida Provisória nº 1.317, de 17/9/2025, convertida na Lei nº 15.352, de 25/2/2026)
 
 Art. 55. (VETADO).
 
-Art. 55-A. Fica criada a Autoridade Nacional de Proteção de Dados (ANPD), autarquia de natureza especial, dotada de autonomia técnica e decisória, com patrimônio próprio e com sede e foro no Distrito Federal. (“Caput” do artigo acrescido pela Medida Provisória nº 869, de 27/12/2018, convertida na Lei nº 13.853, de 8/7/2019, e com nova redação dada pela Medida Provisória nº 1.124, de 13/6/2022, convertida na Lei nº 14.460, de 25/10/2022)
+Art. 55-A. Fica criada a Agência Nacional de Proteção de Dados (ANPD), autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública, dotada de autonomia funcional, técnica, decisória, administrativa e financeira, com patrimônio próprio e com sede e foro no Distrito Federal, nos termos da Lei nº 13.848, de 25 de junho de 2019. (“Caput” do artigo acrescido pela Medida Provisória nº 869, de 27/12/2018, convertida na Lei nº 13.853, de 8/7/2019, e com redação dada pela Medida Provisória nº 1.317, de 17/9/2025, convertida na Lei nº 15.352, de 25/2/2026)
 
 § 1º (Parágrafo acrescido pela Lei nº 13.853, de 8/7/2019, e revogado pela Medida Provisória nº 1.124, de 13/6/2022, convertida na Lei nº 14.460, de 25/10/2022)
 
@@ -836,9 +834,11 @@ IV - Ouvidoria; (Inciso acrescido pela Medida Provisória nº 869, de 27/12/2018
 
 V - (Inciso acrescido pela Medida Provisória nº 869, de 27/12/2018, convertida na Lei nº 13.853, de 8/7/2019 e revogado pela Lei nº 14.460, de 25/10/2022)
 
-V-A - Procuradoria; e (Inciso acrescido pela Lei nº 14.460, de 25/10/2022)
+V-A - Procuradoria; (Inciso acrescido pela Lei nº 14.460, de 25/10/2022, e com redação dada pela Medida Provisória nº 1.317, de 17/9/2025, convertida na Lei nº 15.352, de 25/2/2026)
 
-VI - unidades administrativas e unidades especializadas necessárias à aplicação do disposto nesta Lei. (Inciso acrescido pela Medida Provisória nº 869, de 27/12/2018, convertida na Lei nº 13.853, de 8/7/2019)
+V-B - Auditoria; e (Inciso acrescido pela Medida Provisória nº 1.317, de 17/9/2025, convertida na Lei nº 15.352, de 25/2/2026)
+
+VI - unidades administrativas e unidades especializadas. (Inciso acrescido pela Medida Provisória nº 869, de 27/12/2018, convertida na Lei nº 13.853, de 8/7/2019, e com redação dada pela Medida Provisória nº 1.317, de 17/9/2025, convertida na Lei nº 15.352, de 25/2/2026)
 
 Art. 55-D. O Conselho Diretor da ANPD será composto de 5 (cinco) diretores, incluído o Diretor-Presidente.
 
@@ -930,7 +930,7 @@ XXIV - implementar mecanismos simplificados, inclusive por meio eletrônico, par
 
 § 5º No exercício das competências de que trata o caput deste artigo, a autoridade competente deverá zelar pela preservação do segredo empresarial e do sigilo das informações, nos termos da lei.
 
-§ 6º As reclamações colhidas conforme o disposto no inciso V do caput deste artigo poderão ser analisadas de forma agregada, e as eventuais providências delas decorrentes poderão ser adotadas de forma padronizada.  (Artigo acrescido pela Medida Provisória nº 869, de 27/12/2018, e com redação dada pela Lei nº 13.853, de 8/7/2019, na qual foi convertida a referida Medida Provisória)
+§ 6º As reclamações colhidas conforme o disposto no inciso V do caput deste artigo poderão ser analisadas de forma agregada, e as eventuais providências delas decorrentes poderão ser adotadas de forma padronizada. (Artigo acrescido pela Medida Provisória nº 869, de 27/12/2018, e com redação dada pela Lei nº 13.853, de 8/7/2019, na qual foi convertida a referida Medida Provisória)
 
 Art. 55-K. A aplicação das sanções previstas nesta Lei compete exclusivamente à ANPD, e suas competências prevalecerão, no que se refere à proteção de dados pessoais, sobre as competências correlatas de outras entidades ou órgãos da administração pública.
 

@@ -23,13 +23,20 @@ jobs:
       - name: Montar e provar
         run: python3 scripts/montar.py --remoto
 
+      # So roda se as provas passaram. Baixa so a lista de arquivos (sem os textos).
+      - name: Refazer catalogos
+        run: |
+          git clone --filter=blob:none --no-checkout --depth 1 https://github.com/minutei-ai/leis /tmp/minutei
+          git clone --filter=blob:none --no-checkout --depth 1 https://github.com/ctresb/leis /tmp/ctresb
+          python3 scripts/catalogo.py /tmp/minutei /tmp/ctresb
+
       - name: Publicar se mudou
         run: |
           git config user.name "leis-br robo"
           git config user.email "actions@users.noreply.github.com"
-          git add normas relatorio-montagem.json
-          if git diff --cached --quiet -- normas; then
-            echo "Nenhuma norma mudou."
+          git add normas relatorio-montagem.json catalogo
+          if git diff --cached --quiet -- normas catalogo; then
+            echo "Nenhuma norma nem catalogo mudou."
             exit 0
           fi
           git commit -m "Atualiza normas ($(date -u +%F))"

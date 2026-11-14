@@ -14,25 +14,6 @@ Presidência da República Casa Civil Subchefia para Assuntos Jurídicos
 
 # LEI Nº 6.015, DE 31 DE DEZEMBRO DE 1973.
 
-<!-- nota-edicao:inicio -->
-
-> **Edição consolidada — Presidência da República — Planalto.** Fonte: https://www.planalto.gov.br/ccivil_03/leis/L6015compilada.htm (capturada em 2026-11-04T21:30:00Z, SHA-256 da fonte `1e6fd0a0dfa805a812554e3cc6c2f85fda9c551f3e09a6ef2a47b7ed0873adff`, SHA-256 do conteúdo sem script de proteção `20fb7606f0535c4683e11b923f2b7844f088a222ef6028b60568520ef84a0a01`). Snapshot: `provas/federal-prioridade-5000-11999/fontes/planalto-L6015.htm.xz`. O acervo não certifica vigência.
->
-> Página oficial do Planalto. Notas, remissões, tabelas e trechos riscados da página foram preservados literalmente. Não é republicação isolada do DOU.
->
->
-> Ordinais tipográficos partidos do Planalto (`N<sup><u>o</u></sup>` / variantes com `<span>`/`&nbsp;`) foram normalizados para `Nº ` antes da conversão e da cobertura fonte→Markdown, sem reeditar o texto jurídico.
->
-> Este texto não substitui o publicado no DOU de 31.12.1973 e retificado em 30.10.1975
->
-> Prova de cobertura fonte→Markdown e reconversão: `provas/federal-prioridade-5000-11999/reconciliacao-br-federal-lei-1973-12-31-6015.json`.
->
-> 1 imagem(ns) institucional(is) do cabeçalho da página foram omitidas do Markdown (brasão/logotipo sem texto jurídico).
->
-> 5 tabela(s) da fonte foram convertidas para Markdown/`<table>` no corpo.
-
-<!-- nota-edicao:fim -->
-
 Texto original
 
 Vigência

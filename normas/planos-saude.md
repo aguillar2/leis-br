@@ -14,23 +14,6 @@ Presidência da República Casa Civil Subchefia para Assuntos Jurídicos
 
 # LEI Nº 9.656, DE 3 DE JUNHO DE 1998.
 
-<!-- nota-edicao:inicio -->
-
-> **Edição histórica — Presidência da República — Planalto.** Fonte: https://www.planalto.gov.br/ccivil_03/leis/L9656.htm (capturada em 2026-11-04T21:30:00Z, SHA-256 da fonte `4719c6d84ce94f208eb7d3a18caf34b1c034452f60007619e3f56e455bd6ee7a`, SHA-256 do conteúdo sem script de proteção `02f328de4c37f4923121161b0503e3b94dc5bea30b11ede4e3888d322f2d12c4`). Snapshot: `provas/federal-prioridade-5000-11999/fontes/planalto-L9656.htm.xz`. O acervo não certifica vigência.
->
-> Página oficial do Planalto. Notas, remissões, tabelas e trechos riscados da página foram preservados literalmente. Não é republicação isolada do DOU.
->
->
-> Ordinais tipográficos partidos do Planalto (`N<sup><u>o</u></sup>` / variantes com `<span>`/`&nbsp;`) foram normalizados para `Nº ` antes da conversão e da cobertura fonte→Markdown, sem reeditar o texto jurídico.
->
-> Este texto não substitui o publicado no DOU de 4.6.1998
->
-> Prova de cobertura fonte→Markdown e reconversão: `provas/federal-prioridade-5000-11999/reconciliacao-br-federal-lei-1998-06-03-9656.json`.
->
-> 1 imagem(ns) institucional(is) do cabeçalho da página foram omitidas do Markdown (brasão/logotipo sem texto jurídico).
-
-<!-- nota-edicao:fim -->
-
 Texto compilado
 
 Vigência

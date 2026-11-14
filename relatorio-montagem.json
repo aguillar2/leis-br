@@ -1,7 +1,7 @@
 {
- "montado_em": "2026-11-05",
+ "montado_em": "2026-11-13",
  "commits": {
-  "minutei-ai/leis": "0cee452cb4c45857dafdce01e4c5155024323a10",
+  "minutei-ai/leis": "17d8baa46f84813224b2aa5af9fe0aff888f4358",
   "ctresb/leis": "c9f21b4ab11aa0d7ca6fe861d75028e94219c2d6"
  },
  "normas": [
@@ -9,7 +9,7 @@
    "norma": "cf",
    "apelido": "CF/88",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-constituicao-1988-10-05.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-constituicao-1988-10-05.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -33,7 +33,7 @@
    "norma": "cc",
    "apelido": "Código Civil",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-2002-01-10-10406.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-2002-01-10-10406.md",
    "ok": 2,
    "total": 2,
    "candidatos": [
@@ -75,7 +75,7 @@
    "norma": "cpc",
    "apelido": "CPC",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-2015-03-16-13105.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-2015-03-16-13105.md",
    "ok": 2,
    "total": 2,
    "candidatos": [
@@ -117,13 +117,13 @@
    "norma": "cp",
    "apelido": "Código Penal",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-decreto-lei-1940-12-07-2848.md",
-   "ok": 3,
-   "total": 3,
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-decreto-lei-1940-12-07-2848.md",
+   "ok": 6,
+   "total": 6,
    "candidatos": [
     {
      "fonte": "minutei-ai/leis",
-     "ok": 3,
+     "ok": 6,
      "provas": [
       {
        "id": "CP-103-pu",
@@ -135,6 +135,18 @@
       },
       {
        "id": "CP-147-A",
+       "ok": true
+      },
+      {
+       "id": "CP-121-B",
+       "ok": true
+      },
+      {
+       "id": "CP-129-9",
+       "ok": true
+      },
+      {
+       "id": "CP-155-10",
        "ok": true
       }
      ],
@@ -143,7 +155,7 @@
     },
     {
      "fonte": "ctresb/leis",
-     "ok": 3,
+     "ok": 6,
      "provas": [
       {
        "id": "CP-103-pu",
@@ -155,6 +167,18 @@
       },
       {
        "id": "CP-147-A",
+       "ok": true
+      },
+      {
+       "id": "CP-121-B",
+       "ok": true
+      },
+      {
+       "id": "CP-129-9",
+       "ok": true
+      },
+      {
+       "id": "CP-155-10",
        "ok": true
       }
      ],
@@ -167,16 +191,20 @@
    "norma": "cpp",
    "apelido": "CPP",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-decreto-lei-1941-10-03-3689.md",
-   "ok": 1,
-   "total": 1,
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-decreto-lei-1941-10-03-3689.md",
+   "ok": 2,
+   "total": 2,
    "candidatos": [
     {
      "fonte": "minutei-ai/leis",
-     "ok": 1,
+     "ok": 2,
      "provas": [
       {
        "id": "CPP-38-2",
+       "ok": true
+      },
+      {
+       "id": "CPP-313-VI",
        "ok": true
       }
      ],
@@ -185,10 +213,14 @@
     },
     {
      "fonte": "ctresb/leis",
-     "ok": 1,
+     "ok": 2,
      "provas": [
       {
        "id": "CPP-38-2",
+       "ok": true
+      },
+      {
+       "id": "CPP-313-VI",
        "ok": true
       }
      ],
@@ -201,13 +233,13 @@
    "norma": "lep",
    "apelido": "LEP",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-1984-07-11-7210.md",
-   "ok": 4,
-   "total": 4,
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-1984-07-11-7210.md",
+   "ok": 5,
+   "total": 5,
    "candidatos": [
     {
      "fonte": "minutei-ai/leis",
-     "ok": 4,
+     "ok": 5,
      "provas": [
       {
        "id": "LEP-112-caput",
@@ -223,15 +255,19 @@
       },
       {
        "id": "LEP-126-9",
+       "ok": true
+      },
+      {
+       "id": "LEP-52-8",
        "ok": true
       }
      ],
      "bruto_kb": 152,
-     "vigente_kb": 107
+     "vigente_kb": 105
     },
     {
      "fonte": "ctresb/leis",
-     "ok": 4,
+     "ok": 5,
      "provas": [
       {
        "id": "LEP-112-caput",
@@ -247,6 +283,10 @@
       },
       {
        "id": "LEP-126-9",
+       "ok": true
+      },
+      {
+       "id": "LEP-52-8",
        "ok": true
       }
      ],
@@ -259,7 +299,7 @@
    "norma": "cdc",
    "apelido": "CDC",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-1990-09-11-8078.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-1990-09-11-8078.md",
    "ok": 1,
    "total": 1,
    "candidatos": [
@@ -273,7 +313,7 @@
       }
      ],
      "bruto_kb": 93,
-     "vigente_kb": 82
+     "vigente_kb": 81
     },
     {
      "fonte": "ctresb/leis",
@@ -293,7 +333,7 @@
    "norma": "eca",
    "apelido": "ECA",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-1990-07-13-8069.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-1990-07-13-8069.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -302,7 +342,7 @@
      "ok": 0,
      "provas": [],
      "bruto_kb": 377,
-     "vigente_kb": 244
+     "vigente_kb": 243
     },
     {
      "fonte": "ctresb/leis",
@@ -317,13 +357,13 @@
    "norma": "lmp",
    "apelido": "Lei Maria da Penha",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-2006-08-07-11340.md",
-   "ok": 2,
-   "total": 2,
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-2006-08-07-11340.md",
+   "ok": 5,
+   "total": 5,
    "candidatos": [
     {
      "fonte": "minutei-ai/leis",
-     "ok": 2,
+     "ok": 5,
      "provas": [
       {
        "id": "LMP-16-A",
@@ -331,15 +371,27 @@
       },
       {
        "id": "LMP-24-A",
+       "ok": true
+      },
+      {
+       "id": "LMP-7-VI",
+       "ok": true
+      },
+      {
+       "id": "LMP-16-pu",
+       "ok": true
+      },
+      {
+       "id": "LMP-12-C",
        "ok": true
       }
      ],
      "bruto_kb": 54,
-     "vigente_kb": 45
+     "vigente_kb": 44
     },
     {
      "fonte": "ctresb/leis",
-     "ok": 2,
+     "ok": 5,
      "provas": [
       {
        "id": "LMP-16-A",
@@ -347,6 +399,18 @@
       },
       {
        "id": "LMP-24-A",
+       "ok": true
+      },
+      {
+       "id": "LMP-7-VI",
+       "ok": true
+      },
+      {
+       "id": "LMP-16-pu",
+       "ok": true
+      },
+      {
+       "id": "LMP-12-C",
        "ok": true
       }
      ],
@@ -359,7 +423,7 @@
    "norma": "alimentos",
    "apelido": "Lei de Alimentos",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-1968-07-25-5478.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-1968-07-25-5478.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -368,7 +432,7 @@
      "ok": 0,
      "provas": [],
      "bruto_kb": 18,
-     "vigente_kb": 12
+     "vigente_kb": 11
     },
     {
      "fonte": "ctresb/leis",
@@ -400,7 +464,7 @@
    "norma": "alienacao-parental",
    "apelido": "Alienação parental",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-2010-08-26-12318.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-2010-08-26-12318.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -446,7 +510,7 @@
    "norma": "jec",
    "apelido": "Juizados Especiais",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-1995-09-26-9099.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-1995-09-26-9099.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -455,7 +519,7 @@
      "ok": 0,
      "provas": [],
      "bruto_kb": 46,
-     "vigente_kb": 39
+     "vigente_kb": 38
     },
     {
      "fonte": "ctresb/leis",
@@ -470,7 +534,7 @@
    "norma": "bem-de-familia",
    "apelido": "Bem de família",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-1990-03-29-8009.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-1990-03-29-8009.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -479,7 +543,7 @@
      "ok": 0,
      "provas": [],
      "bruto_kb": 7,
-     "vigente_kb": 5
+     "vigente_kb": 3
     },
     {
      "fonte": "ctresb/leis",
@@ -494,7 +558,7 @@
    "norma": "lindb",
    "apelido": "LINDB",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-decreto-lei-1942-09-04-4657.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-decreto-lei-1942-09-04-4657.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -518,7 +582,7 @@
    "norma": "clt",
    "apelido": "CLT",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-decreto-lei-1943-05-01-5452.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-decreto-lei-1943-05-01-5452.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -542,7 +606,7 @@
    "norma": "drogas",
    "apelido": "Lei de Drogas",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-2006-08-23-11343.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-2006-08-23-11343.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -551,7 +615,7 @@
      "ok": 0,
      "provas": [],
      "bruto_kb": 123,
-     "vigente_kb": 79
+     "vigente_kb": 78
     },
     {
      "fonte": "ctresb/leis",
@@ -566,7 +630,7 @@
    "norma": "desarmamento",
    "apelido": "Estatuto do Desarmamento",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-2003-12-22-10826.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-2003-12-22-10826.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -575,7 +639,7 @@
      "ok": 0,
      "provas": [],
      "bruto_kb": 71,
-     "vigente_kb": 38
+     "vigente_kb": 37
     },
     {
      "fonte": "ctresb/leis",
@@ -590,21 +654,31 @@
    "norma": "hediondos",
    "apelido": "Crimes hediondos",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-1990-07-25-8072.md",
-   "ok": 0,
-   "total": 0,
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-1990-07-25-8072.md",
+   "ok": 1,
+   "total": 1,
    "candidatos": [
     {
      "fonte": "minutei-ai/leis",
-     "ok": 0,
-     "provas": [],
+     "ok": 1,
+     "provas": [
+      {
+       "id": "HED-1-I-C",
+       "ok": true
+      }
+     ],
      "bruto_kb": 29,
-     "vigente_kb": 12
+     "vigente_kb": 11
     },
     {
      "fonte": "ctresb/leis",
-     "ok": 0,
-     "provas": [],
+     "ok": 1,
+     "provas": [
+      {
+       "id": "HED-1-I-C",
+       "ok": true
+      }
+     ],
      "bruto_kb": 14,
      "vigente_kb": 14
     }
@@ -614,7 +688,7 @@
    "norma": "abuso-autoridade",
    "apelido": "Abuso de autoridade",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-2019-09-05-13869.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-2019-09-05-13869.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -638,21 +712,31 @@
    "norma": "oab",
    "apelido": "Estatuto da Advocacia",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-1994-07-04-8906.md",
-   "ok": 0,
-   "total": 0,
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-1994-07-04-8906.md",
+   "ok": 1,
+   "total": 1,
    "candidatos": [
     {
      "fonte": "minutei-ai/leis",
-     "ok": 0,
-     "provas": [],
+     "ok": 1,
+     "provas": [
+      {
+       "id": "OAB-22-9",
+       "ok": true
+      }
+     ],
      "bruto_kb": 109,
-     "vigente_kb": 85
+     "vigente_kb": 84
     },
     {
      "fonte": "ctresb/leis",
-     "ok": 0,
-     "provas": [],
+     "ok": 1,
+     "provas": [
+      {
+       "id": "OAB-22-9",
+       "ok": true
+      }
+     ],
      "bruto_kb": 90,
      "vigente_kb": 89
     }
@@ -662,21 +746,31 @@
    "norma": "lgpd",
    "apelido": "LGPD",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-2018-08-14-13709.md",
-   "ok": 0,
-   "total": 0,
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/edicoes/br-federal-lei-2018-08-14-13709-consolidada.md",
+   "ok": 1,
+   "total": 1,
    "candidatos": [
     {
      "fonte": "minutei-ai/leis",
-     "ok": 0,
-     "provas": [],
-     "bruto_kb": 105,
+     "ok": 1,
+     "provas": [
+      {
+       "id": "LGPD-55-A",
+       "ok": true
+      }
+     ],
+     "bruto_kb": 95,
      "vigente_kb": 79
     },
     {
      "fonte": "ctresb/leis",
      "ok": 0,
-     "provas": [],
+     "provas": [
+      {
+       "id": "LGPD-55-A",
+       "ok": false
+      }
+     ],
      "bruto_kb": 80,
      "vigente_kb": 79
     }
@@ -686,7 +780,7 @@
    "norma": "marco-civil",
    "apelido": "Marco Civil da Internet",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-2014-04-23-12965.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-2014-04-23-12965.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -710,7 +804,7 @@
    "norma": "planos-saude",
    "apelido": "Planos de saúde",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-1998-06-03-9656.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-1998-06-03-9656.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -719,7 +813,7 @@
      "ok": 0,
      "provas": [],
      "bruto_kb": 172,
-     "vigente_kb": 83
+     "vigente_kb": 82
     },
     {
      "fonte": "ctresb/leis",
@@ -734,21 +828,31 @@
    "norma": "idoso",
    "apelido": "Estatuto da Pessoa Idosa",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-2003-10-01-10741.md",
-   "ok": 0,
-   "total": 0,
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-2003-10-01-10741.md",
+   "ok": 1,
+   "total": 1,
    "candidatos": [
     {
      "fonte": "minutei-ai/leis",
-     "ok": 0,
-     "provas": [],
+     "ok": 1,
+     "provas": [
+      {
+       "id": "IDOSO-94",
+       "ok": true
+      }
+     ],
      "bruto_kb": 106,
-     "vigente_kb": 64
+     "vigente_kb": 62
     },
     {
      "fonte": "ctresb/leis",
      "ok": 0,
-     "provas": [],
+     "provas": [
+      {
+       "id": "IDOSO-94",
+       "ok": false
+      }
+     ],
      "bruto_kb": 67,
      "vigente_kb": 67
     }
@@ -758,7 +862,7 @@
    "norma": "pcd",
    "apelido": "Estatuto da Pessoa com Deficiência",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-2015-07-06-13146.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-2015-07-06-13146.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -782,7 +886,7 @@
    "norma": "locacao",
    "apelido": "Lei do Inquilinato",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-1991-10-18-8245.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-1991-10-18-8245.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -791,7 +895,7 @@
      "ok": 0,
      "provas": [],
      "bruto_kb": 67,
-     "vigente_kb": 55
+     "vigente_kb": 54
     },
     {
      "fonte": "ctresb/leis",
@@ -806,7 +910,7 @@
    "norma": "registros-publicos",
    "apelido": "Registros Públicos",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-1973-12-31-6015.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-1973-12-31-6015.md",
    "ok": 0,
    "total": 0,
    "candidatos": [
@@ -815,7 +919,7 @@
      "ok": 0,
      "provas": [],
      "bruto_kb": 290,
-     "vigente_kb": 225
+     "vigente_kb": 224
     },
     {
      "fonte": "ctresb/leis",
@@ -830,7 +934,7 @@
    "norma": "pacote-anticrime",
    "apelido": "Pacote Anticrime",
    "escolhida": "minutei-ai/leis",
-   "arquivo": "https://github.com/minutei-ai/leis/blob/0cee452cb4c45857dafdce01e4c5155024323a10/federal/br-federal-lei-2019-12-24-13964.md",
+   "arquivo": "https://github.com/minutei-ai/leis/blob/17d8baa46f84813224b2aa5af9fe0aff888f4358/federal/br-federal-lei-2019-12-24-13964.md",
    "ok": 0,
    "total": 0,
    "candidatos": [

@@ -6,30 +6,13 @@ fonte_acervo: "minutei-ai/leis"
 fonte_arquivo: "https://github.com/minutei-ai/leis/blob/HEAD/federal/br-federal-lei-1984-07-11-7210.md"
 fonte_oficial: "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm"
 data_e_commit: "ver relatorio-montagem.json"
-provas_de_atualizacao: "4/4"
+provas_de_atualizacao: "5/5"
 aviso: "Texto informativo. Confira a vigencia na fonte oficial antes de citar em peca."
 ---
 
 Presidência da República Casa Civil Subchefia para Assuntos Jurídicos
 
 # LEI Nº 7.210, DE 11 DE JULHO DE 1984.
-
-<!-- nota-edicao:inicio -->
-
-> **Edição histórica — Presidência da República — Planalto.** Fonte: https://www.planalto.gov.br/ccivil_03/leis/L7210.htm (capturada em 2026-11-04T21:30:00Z, SHA-256 da fonte `99ce0d62a3ffde90d2eedf8a435b1a8f0348ec88c912fc0c9de113b80ce05c9c`, SHA-256 do conteúdo sem script de proteção `c32ed04d7aaf958a11bf9c34402dbc29b307ca57c169f1da32052d0dc7c6e8c1`). Snapshot: `provas/federal-prioridade-5000-11999/fontes/planalto-L7210.htm.xz`. O acervo não certifica vigência.
->
-> Página oficial do Planalto. Notas, remissões, tabelas e trechos riscados da página foram preservados literalmente. Não é republicação isolada do DOU.
->
->
-> Ordinais tipográficos partidos do Planalto (`N<sup><u>o</u></sup>` / variantes com `<span>`/`&nbsp;`) foram normalizados para `Nº ` antes da conversão e da cobertura fonte→Markdown, sem reeditar o texto jurídico.
->
-> Este texto não substitui o publicado no DOU de 13.7.1984
->
-> Prova de cobertura fonte→Markdown e reconversão: `provas/federal-prioridade-5000-11999/reconciliacao-br-federal-lei-1984-07-11-7210.json`.
->
-> 1 imagem(ns) institucional(is) do cabeçalho da página foram omitidas do Markdown (brasão/logotipo sem texto jurídico).
-
-<!-- nota-edicao:fim -->
 
 Texto compilado
 

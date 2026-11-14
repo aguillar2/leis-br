@@ -6,30 +6,13 @@ fonte_acervo: "minutei-ai/leis"
 fonte_arquivo: "https://github.com/minutei-ai/leis/blob/HEAD/federal/br-federal-lei-1994-07-04-8906.md"
 fonte_oficial: "https://www.planalto.gov.br/ccivil_03/leis/l8906.htm"
 data_e_commit: "ver relatorio-montagem.json"
-provas_de_atualizacao: "nenhuma definida"
+provas_de_atualizacao: "1/1"
 aviso: "Texto informativo. Confira a vigencia na fonte oficial antes de citar em peca."
 ---
 
 Presidência da República Casa Civil Subchefia para Assuntos Jurídicos
 
 # LEI Nº 8.906, DE 4 DE JULHO DE 1994.
-
-<!-- nota-edicao:inicio -->
-
-> **Edição histórica — Presidência da República — Planalto.** Fonte: https://www.planalto.gov.br/ccivil_03/leis/L8906.htm (capturada em 2026-11-04T21:30:00Z, SHA-256 da fonte `ecfa034840622725225f505aa35a28f3c3cebeab9b41ae7eb4c413cb4d54eef4`, SHA-256 do conteúdo sem script de proteção `896b43dcb63438c96e864635e8293b3a7fe0512cb1a747f42d704b921a7101cb`). Snapshot: `provas/federal-prioridade-5000-11999/fontes/planalto-L8906.htm.xz`. O acervo não certifica vigência.
->
-> Página oficial do Planalto. Notas, remissões, tabelas e trechos riscados da página foram preservados literalmente. Não é republicação isolada do DOU.
->
->
-> Ordinais tipográficos partidos do Planalto (`N<sup><u>o</u></sup>` / variantes com `<span>`/`&nbsp;`) foram normalizados para `Nº ` antes da conversão e da cobertura fonte→Markdown, sem reeditar o texto jurídico.
->
-> Este texto não substitui o publicado no DOU de 5.7.1994.
->
-> Prova de cobertura fonte→Markdown e reconversão: `provas/federal-prioridade-5000-11999/reconciliacao-br-federal-lei-1994-07-04-8906.json`.
->
-> 1 imagem(ns) institucional(is) do cabeçalho da página foram omitidas do Markdown (brasão/logotipo sem texto jurídico).
-
-<!-- nota-edicao:fim -->
 
 (Vide ADIN 6278)
 

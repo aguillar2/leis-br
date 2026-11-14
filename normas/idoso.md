@@ -6,30 +6,13 @@ fonte_acervo: "minutei-ai/leis"
 fonte_arquivo: "https://github.com/minutei-ai/leis/blob/HEAD/federal/br-federal-lei-2003-10-01-10741.md"
 fonte_oficial: "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm"
 data_e_commit: "ver relatorio-montagem.json"
-provas_de_atualizacao: "nenhuma definida"
+provas_de_atualizacao: "1/1"
 aviso: "Texto informativo. Confira a vigencia na fonte oficial antes de citar em peca."
 ---
 
 Presidência da República Casa Civil Subchefia para Assuntos Jurídicos
 
 # LEI Nº 10.741, DE 1º DE OUTUBRO DE 2003.
-
-<!-- nota-edicao:inicio -->
-
-> **Edição histórica — Presidência da República — Planalto.** Fonte: https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm (capturada em 2026-11-04T21:30:00Z, SHA-256 da fonte `9b1a6285fd17c07383739e51c1610bfb3ffa7c01a23a8156dcd92283543875c2`, SHA-256 do conteúdo sem script de proteção `22f27ab4e02e944de581a3ef91b1e75e8d46b2df0889d4a1e9ff2816ef81ffe5`). Snapshot: `provas/federal-prioridade-5000-11999/fontes/planalto-L10741.htm.xz`. O acervo não certifica vigência.
->
-> Página oficial do Planalto. Notas, remissões, tabelas e trechos riscados da página foram preservados literalmente. Não é republicação isolada do DOU.
->
->
-> Ordinais tipográficos partidos do Planalto (`N<sup><u>o</u></sup>` / variantes com `<span>`/`&nbsp;`) foram normalizados para `Nº ` antes da conversão e da cobertura fonte→Markdown, sem reeditar o texto jurídico.
->
-> Este texto não substitui o publicado no DOU de 3.10.2003
->
-> Prova de cobertura fonte→Markdown e reconversão: `provas/federal-prioridade-5000-11999/reconciliacao-br-federal-lei-2003-10-01-10741.json`.
->
-> 1 imagem(ns) institucional(is) do cabeçalho da página foram omitidas do Markdown (brasão/logotipo sem texto jurídico).
-
-<!-- nota-edicao:fim -->
 
 Texto compilado
 

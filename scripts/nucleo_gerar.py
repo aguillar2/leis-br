@@ -49,7 +49,12 @@ for i, ap, t, tm, pc, pp, d, n, of in L:
         a['ctresb/leis'] = 'constituicao.md'
     else:
         fm = f'federal/br-federal-{tm}-{d}-{n}.md'
-        if os.path.exists(os.path.join(MIN, fm)):
+        # O minutei guarda em federal/edicoes/ a edicao consolidada quando o arquivo
+        # principal e uma edicao antiga (caso da LGPD, sem a Lei 15.352/2026). Prefira-a.
+        fe = f'federal/edicoes/br-federal-{tm}-{d}-{n}-consolidada.md'
+        if os.path.exists(os.path.join(MIN, fe)):
+            a['minutei-ai/leis'] = fe
+        elif os.path.exists(os.path.join(MIN, fm)):
             a['minutei-ai/leis'] = fm
         fc = f'federal/{pc}/{d[:4]}/{pp}-{n}-{d}.md'
         if os.path.exists(os.path.join(CTR, fc)):

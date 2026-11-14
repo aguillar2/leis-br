@@ -14,21 +14,6 @@ Presidência da República Casa Civil Subchefia para Assuntos Jurídicos
 
 # LEI Nº 8.009, DE 29 DE MARÇO DE 1990.
 
-<!-- nota-edicao:inicio -->
-
-> **Edição histórica — Presidência da República — Planalto.** Fonte: https://www.planalto.gov.br/ccivil_03/leis/L8009.htm (capturada em 2026-11-04T21:30:00Z, SHA-256 da fonte `92778a5de2b5dddbba7cfbc5f72ec36402b0f6cd8457b44b1452c05b53bc36e4`, SHA-256 do conteúdo sem script de proteção `a0f34dec4877bf1a7cab22754fda54c811c341f69a8b1d8ea0adb7669da58fed`). Snapshot: `provas/federal-prioridade-5000-11999/fontes/planalto-L8009.htm.xz`. O acervo não certifica vigência.
->
-> Página oficial do Planalto. Notas, remissões, tabelas e trechos riscados da página foram preservados literalmente. Não é republicação isolada do DOU.
->
->
-> Ordinais tipográficos partidos do Planalto (`N<sup><u>o</u></sup>` / variantes com `<span>`/`&nbsp;`) foram normalizados para `Nº ` antes da conversão e da cobertura fonte→Markdown, sem reeditar o texto jurídico.
->
-> Prova de cobertura fonte→Markdown e reconversão: `provas/federal-prioridade-5000-11999/reconciliacao-br-federal-lei-1990-03-29-8009.json`.
->
-> 1 imagem(ns) institucional(is) do cabeçalho da página foram omitidas do Markdown (brasão/logotipo sem texto jurídico).
-
-<!-- nota-edicao:fim -->
-
 Conversão da Medida Provisória nº 143, de 1990
 
 Dispõe sobre a impenhorabilidade do bem de família.

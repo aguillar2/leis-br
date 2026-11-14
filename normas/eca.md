@@ -12,19 +12,6 @@ aviso: "Texto informativo. Confira a vigencia na fonte oficial antes de citar em
 
 # LEI Nº 8.069, DE 13 DE JULHO DE 1990.
 
-<!-- nota-edicao:inicio -->
-
-> **Edição consolidada — Presidência da República — Planalto (lote CDC/ECA).** Fonte: https://www.planalto.gov.br/ccivil_03/leis/l8069.htm (capturada em 2026-11-04T12:15:19Z, SHA-256 da fonte `9cac53f6ace3a3c8de324b43d91bedd3d549d979b8c4ef3ef8a9d36ac40d3a42`). O acervo não certifica vigência.
->
-> Identidade normativa: Lei 8069/1990; aliases observados na fonte/catalogação: ECA, Estatuto da Criança e do Adolescente, Estatuto da Crianca e do Adolescente.
->
->
-> A conferência usa a edição atualizada da Câmara dos Deputados sem combinar redações; divergências conhecidas ficam no manifesto e nas provas deste lote.
->
-> Normalização aplicada só ao markup partido de ordinais tipográficos do Planalto (`3 <u><sup>o</sup></u>` → `3º`), sem reeditar o texto jurídico.
-
-<!-- nota-edicao:fim -->
-
 Texto compilado
 
 Vigência

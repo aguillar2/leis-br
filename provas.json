@@ -148,5 +148,116 @@
   "contem": [
    "em parentes consanguíneos"
   ]
+ },
+ {
+  "id": "CP-121-B",
+  "norma": "cp",
+  "lei": "Lei 15.384/2026",
+  "dispositivo": "CP, art. 121-B (vicaricídio)",
+  "contem": [
+   "Matar descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da mulher, com o fim específico de causar-lhe sofrimento, punição ou controle"
+  ]
+ },
+ {
+  "id": "CP-129-9",
+  "norma": "cp",
+  "lei": "Lei 15.455/2026",
+  "dispositivo": "CP, art. 129, § 9º (lesão doméstica e trabalho doméstico)",
+  "contem": [
+   "pessoa com relação de trabalho doméstico ou com quem conviva ou tenha convivido"
+  ]
+ },
+ {
+  "id": "CP-155-10",
+  "norma": "cp",
+  "lei": "Lei 15.517/2026",
+  "dispositivo": "CP, art. 155, § 10 (furto de combustível)",
+  "contem": [
+   "se a subtração for de petróleo e derivados, gás natural e suas frações recuperáveis"
+  ]
+ },
+ {
+  "id": "HED-1-I-C",
+  "norma": "hediondos",
+  "lei": "Lei 15.384/2026",
+  "dispositivo": "Lei 8.072/90, art. 1º, I-C (vicaricídio hediondo)",
+  "contem": [
+   "vicaricídio (art. 121-B)"
+  ]
+ },
+ {
+  "id": "LMP-7-VI",
+  "norma": "lmp",
+  "lei": "Lei 15.384/2026",
+  "dispositivo": "Maria da Penha, art. 7º, VI (violência vicária)",
+  "contem": [
+   "a violência vicária, entendida como qualquer forma de violência praticada contra descendente, ascendente, dependente, enteado, parente"
+  ]
+ },
+ {
+  "id": "LMP-16-pu",
+  "norma": "lmp",
+  "lei": "Lei 15.380/2026",
+  "dispositivo": "Maria da Penha, art. 16, p. único (retratação só a pedido da vítima)",
+  "contem": [
+   "somente será designada pelo juiz mediante manifestação expressa de seu desejo de se retratar"
+  ]
+ },
+ {
+  "id": "LMP-12-C",
+  "norma": "lmp",
+  "lei": "Lei 15.411/2026",
+  "dispositivo": "Maria da Penha, art. 12-C (afastamento por risco sexual, psicológico, moral ou patrimonial)",
+  "contem": [
+   "à vida ou à integridade física, sexual, psicológica, moral ou patrimonial da mulher"
+  ]
+ },
+ {
+  "id": "LEP-52-8",
+  "norma": "lep",
+  "lei": "Lei 15.410/2026",
+  "dispositivo": "LEP, art. 52, § 8º (RDD para agressor que ameaça a vítima)",
+  "contem": [
+   "o preso que, tendo cometido crime de violência doméstica e familiar contra a mulher, ameace ou pratique violência contra a vítima ou seus familiares"
+  ]
+ },
+ {
+  "id": "OAB-22-9",
+  "norma": "oab",
+  "lei": "Lei 15.472/2026",
+  "dispositivo": "Estatuto da Advocacia, art. 22, § 9º (honorários com natureza alimentar)",
+  "contem": [
+   "têm natureza alimentar e gozam dos mesmos privilégios dos créditos oriundos da legislação do trabalho"
+  ]
+ },
+ {
+  "id": "IDOSO-94",
+  "norma": "idoso",
+  "lei": "Lei 15.163/2025",
+  "dispositivo": "Estatuto da Pessoa Idosa, art. 94 (sem Lei 9.099 nos crimes com violência)",
+  "contem": [
+   "aos crimes praticados com violência contra a pessoa idosa, independentemente da pena prevista, não se aplica a Lei nº 9.099"
+  ],
+  "ausente": [
+   "cuja pena máxima privativa de liberdade não ultrapasse 4 (quatro) anos, aplica-se o procedimento previsto na Lei nº 9.099"
+  ]
+ },
+ {
+  "id": "LGPD-55-A",
+  "norma": "lgpd",
+  "lei": "Lei 15.352/2026",
+  "dispositivo": "LGPD, art. 55-A (ANPD vira Agência Nacional)",
+  "contem": [
+   "Fica criada a Agência Nacional de Proteção de Dados (ANPD)"
+  ]
+ },
+ {
+  "id": "CPP-313-VI",
+  "norma": "cpp",
+  "lei": "Lei 15.487/2026",
+  "dispositivo": "CPP, art. 313, VI (preventiva em crime sexual contra criança ou adolescente)",
+  "contem": [
+   "nos crimes contra a dignidade sexual praticados contra criança ou adolescente ou os previstos nos arts. 240 a 241-D e 244-A da Lei nº 8.069"
+  ]
  }
 ]

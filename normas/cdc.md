@@ -12,19 +12,6 @@ aviso: "Texto informativo. Confira a vigencia na fonte oficial antes de citar em
 
 # LEI Nº 8.078, DE 11 DE SETEMBRO DE 1990.
 
-<!-- nota-edicao:inicio -->
-
-> **Edição consolidada — Presidência da República — Planalto (lote CDC/ECA).** Fonte: https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm (capturada em 2026-11-04T12:15:17Z, SHA-256 da fonte `40234bea6680a23d5b1441bd08ef22d37864980bd9f12ccd513103915e8f6e9f`). O acervo não certifica vigência.
->
-> Identidade normativa: Lei 8078/1990; aliases observados na fonte/catalogação: CDC, Código de Defesa do Consumidor, Codigo de Defesa do Consumidor.
->
->
-> A conferência usa a edição atualizada da Câmara dos Deputados sem combinar redações; divergências conhecidas ficam no manifesto e nas provas deste lote.
->
-> Normalização aplicada só ao markup partido de ordinais tipográficos do Planalto (`3 <u><sup>o</sup></u>` → `3º`), sem reeditar o texto jurídico.
-
-<!-- nota-edicao:fim -->
-
 Vigência Mensagem de veto Regulamento Regulamento Regulamento (Vide Decreto nº 2.181, de 1997)
 
 (Vide pela Lei nº 13.425, de 2017) (Vigência)

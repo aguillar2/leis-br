@@ -22,6 +22,9 @@ FRONT = re.compile(r'\A---\n.*?\n---\n', re.S)
 IMG = re.compile(r'!\[[^\]]*\]\(data:image/[^)]*\)')
 LINK = re.compile(r'\[([^\]]*)\]\((?:https?:|#)[^)]*\)')
 TACHADO = re.compile(r'~~[^\n]*?~~')
+# nota editorial do acervo minutei ("Edicao historica...", "trechos riscados foram
+# preservados..."): descreve o arquivo de origem, nao este texto ja limpo
+NOTA_EDICAO = re.compile(r'<!-- nota-edicao:inicio -->.*?<!-- nota-edicao:fim -->\n?', re.S)
 
 
 import urllib.request, urllib.error
@@ -57,6 +60,7 @@ def ler(base, rel, sha):
 
 def vigente(texto):
     t = FRONT.sub('', texto, count=1)
+    t = NOTA_EDICAO.sub('', t)
     t = IMG.sub('', t)
     t = TACHADO.sub('', t)
     t = LINK.sub(r'\1', t)

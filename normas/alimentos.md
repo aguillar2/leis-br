@@ -14,23 +14,6 @@ Presidência da República Subchefia para Assuntos Jurídicos
 
 # LEI Nº 5.478, DE 25 DE JULHO DE 1968.
 
-<!-- nota-edicao:inicio -->
-
-> **Edição histórica — Presidência da República — Planalto.** Fonte: https://www.planalto.gov.br/ccivil_03/leis/L5478.htm (capturada em 2026-11-04T21:30:00Z, SHA-256 da fonte `13c7b720d05bc2c24e410674d6ca5dc760bc30e2c48951659f99dfcbd26b8f01`, SHA-256 do conteúdo sem script de proteção `72ad88184b3d29f01bb2dd1c4d10815243e152730f0eb917e034cf077efd3d06`). Snapshot: `provas/federal-prioridade-5000-11999/fontes/planalto-L5478.htm.xz`. O acervo não certifica vigência.
->
-> Página oficial do Planalto. Notas, remissões, tabelas e trechos riscados da página foram preservados literalmente. Não é republicação isolada do DOU.
->
->
-> Ordinais tipográficos partidos do Planalto (`N<sup><u>o</u></sup>` / variantes com `<span>`/`&nbsp;`) foram normalizados para `Nº ` antes da conversão e da cobertura fonte→Markdown, sem reeditar o texto jurídico.
->
-> Este texto não substitui o publicado no DOU de 26.7.1968 e retificado em 14.8.1968
->
-> Prova de cobertura fonte→Markdown e reconversão: `provas/federal-prioridade-5000-11999/reconciliacao-br-federal-lei-1968-07-25-5478.json`.
->
-> 1 imagem(ns) institucional(is) do cabeçalho da página foram omitidas do Markdown (brasão/logotipo sem texto jurídico).
-
-<!-- nota-edicao:fim -->
-
 (Vide Lei nº 8.971, de 1994)
 
 Vigência

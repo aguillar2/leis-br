@@ -11,22 +11,22 @@ Feito para ler, pesquisar e, principalmente, para dar de contexto a IA (Claude, 
 | Pasta / arquivo | O que é |
 | --- | --- |
 | [`normas/`](normas/) | 30 normas em texto vigente: CF, CC, CPC, CP, CPP, LEP, CDC, ECA, Maria da Penha, Alimentos, CLT, Drogas, LGPD, Estatuto da OAB, Planos de Saúde e outras ([lista completa](#as-30-normas)) |
-| [`provas.json`](provas.json) | As 16 "provas de atualização": trechos que **têm** de estar no texto (alterações de 2021 a 2026) e trechos revogados que **não podem** estar |
-| [`catalogo/federal.csv`](catalogo/federal.csv) | Índice de 172.931 normas federais, com o caminho de cada uma nos dois acervos de origem — para achar qualquer norma fora do núcleo |
+| [`provas.json`](provas.json) | As 28 "provas de atualização": trechos que **têm** de estar no texto (alterações de 2021 a 2026, cada uma conferida contra o texto da lei que alterou) e trechos revogados que **não podem** estar |
+| [`catalogo/`](catalogo/) | Índices para achar qualquer norma fora do núcleo, com o caminho em cada acervo de origem: [`federal.csv`](catalogo/federal.csv) (172.931 normas), [`estadual-mg.csv`](catalogo/estadual-mg.csv) (91.533) e [`estadual-mt.csv`](catalogo/estadual-mt.csv) (26.179). O mapa do que cada acervo tem — inclusive súmulas, temas e atos da Receita e da Anvisa no ctresb — está em [`ACERVOS.md`](catalogo/ACERVOS.md) |
 | [`RELATORIO.md`](RELATORIO.md) | A análise dos quatro repositórios avaliados e por que este compilado existe |
 | [`relatorio-montagem.json`](relatorio-montagem.json) | Resultado da última montagem: fonte escolhida, commit de origem e resultado de cada prova |
 | [`scripts/`](scripts/) | O montador (`montar.py`), o gerador do catálogo e da lista do núcleo |
 
 ## Por que não usar direto os acervos grandes
 
-Testei quatro repositórios públicos que prometem "todas as leis do Brasil". Resumo (detalhes no [RELATORIO.md](RELATORIO.md)):
+Testei quatro repositórios públicos que prometem "todas as leis do Brasil". Resumo da reconferência de 13/11/2026 (detalhes no [RELATORIO.md](RELATORIO.md)):
 
-- **[ctresb/leis](https://github.com/ctresb/leis)** — o mais amplo (≈ 170 mil normas federais, 16,5 mil leis) e o mais popular. Mas, em 05/11/2026, mostrava **os arts. 757 a 802 do Código Civil (contrato de seguro) como vigentes**, revogados pela Lei 15.040/2024 desde 10/12/2025, e **não tinha o art. 1.035-A do CPC** (filtro de relevância do REsp, Lei 15.484/2026).
-- **[minutei-ai/leis](https://github.com/minutei-ai/leis)** — menor (≈ 96 mil normas federais, 6,5 mil leis), mas acertou todas as provas. Mantém o texto revogado **riscado** ao lado do vigente, como o Planalto — ótimo para humano, arriscado para IA.
+- **[ctresb/leis](https://github.com/ctresb/leis)** — o maior e o mais popular (2,8 mil estrelas): 1,2 milhão de arquivos, entre normas federais, estaduais, municipais, atos da Receita e da Anvisa e súmulas e temas do STF, STJ e TST. No texto federal, porém, errou **4 das 28 provas**: mostra **os arts. 757 a 802 do Código Civil (seguro) como vigentes**, revogados pela Lei 15.040/2024; não tem o **art. 1.035-A do CPC** (Lei 15.484/2026); traz a LGPD sem a **Agência Nacional de Proteção de Dados** (Lei 15.352/2026); e mantém o **art. 94 do Estatuto da Pessoa Idosa** antigo, que mandava aplicar a Lei 9.099 (mudou com a Lei 15.163/2025). Aqui ele entra como fonte de 2 normas do núcleo e de todos os catálogos.
+- **[minutei-ai/leis](https://github.com/minutei-ai/leis)** — menor (≈ 100 mil arquivos federais), mas acertou todas as provas — na LGPD, só na edição consolidada que ele guarda em `federal/edicoes/`, porque o arquivo principal é uma versão antiga. Mantém o texto revogado **riscado** ao lado do vigente, como o Planalto — ótimo para humano, arriscado para IA.
 - **[danalec/legalize-br](https://github.com/danalec/legalize-br)** — apesar do nome, é quase só **ementa** (sem texto integral) de atos municipais do RS e projetos de lei, e marca todas as 198 mil entradas como "vigente". Não serve para consulta.
 - **[minutei-ai/precedentes](https://github.com/minutei-ai/precedentes)** — súmulas, temas e teses de 212 órgãos com situação (vigente/cancelada) e link para o BNP/CNJ. Bom; não entra aqui porque é jurisprudência, mas vale usar junto.
 
-Este repositório pega o melhor de cada um: para cada norma, baixa a versão dos dois acervos de leis, **remove o texto revogado**, imagens embutidas e links, roda as provas e **só publica a versão que passa em todas**.
+Este repositório pega o melhor de cada um: para cada norma, baixa a versão dos dois acervos de leis, **remove o texto revogado**, as notas editoriais do acervo, imagens embutidas e links, roda as provas e **só publica a versão que passa em todas**.
 
 ## Como funciona a atualização
 
@@ -35,7 +35,7 @@ Toda segunda-feira, 06:17 (Brasília), o robô em [`.github/workflows/atualizar.
 1. baixa só os ~60 arquivos do núcleo dos acervos de origem (15 segundos, sem clonar 30 GB);
 2. gera o texto vigente e roda as provas;
 3. **se qualquer prova falhar, não publica nada** — e o GitHub avisa o dono do repositório por e-mail;
-4. se tudo passou e alguma norma mudou, faz o commit.
+4. se tudo passou, refaz os catálogos (baixa só a lista de arquivos dos dois acervos, alguns segundos) e, se algo mudou, faz o commit.
 
 Para rodar na sua máquina: `python3 scripts/montar.py --remoto` (só Python 3, sem dependências).
 

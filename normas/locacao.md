@@ -14,23 +14,6 @@ Presidência da República Casa Civil Subchefia para Assuntos Jurídicos
 
 # LEI Nº 8.245, DE 18 DE OUTUBRO DE 1991.
 
-<!-- nota-edicao:inicio -->
-
-> **Edição histórica — Presidência da República — Planalto.** Fonte: https://www.planalto.gov.br/ccivil_03/leis/L8245.htm (capturada em 2026-11-04T21:30:00Z, SHA-256 da fonte `46dd75acf7b57b9c11521322fd9fc4235c6fb8c6f57e9b76a89ad0e034b2e0cc`, SHA-256 do conteúdo sem script de proteção `c325efe1d58ae3259bccb7dbeec48eabb0767e122dd6dea6c45d4d36142244cc`). Snapshot: `provas/federal-prioridade-5000-11999/fontes/planalto-L8245.htm.xz`. O acervo não certifica vigência.
->
-> Página oficial do Planalto. Notas, remissões, tabelas e trechos riscados da página foram preservados literalmente. Não é republicação isolada do DOU.
->
->
-> Ordinais tipográficos partidos do Planalto (`N<sup><u>o</u></sup>` / variantes com `<span>`/`&nbsp;`) foram normalizados para `Nº ` antes da conversão e da cobertura fonte→Markdown, sem reeditar o texto jurídico.
->
-> Este texto não substitui o publicado no DOU de 21.10.1991
->
-> Prova de cobertura fonte→Markdown e reconversão: `provas/federal-prioridade-5000-11999/reconciliacao-br-federal-lei-1991-10-18-8245.json`.
->
-> 1 imagem(ns) institucional(is) do cabeçalho da página foram omitidas do Markdown (brasão/logotipo sem texto jurídico).
-
-<!-- nota-edicao:fim -->
-
 Mensagem de veto
 
 Texto compilado

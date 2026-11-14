@@ -14,25 +14,6 @@ Presidência da República Casa Civil Subchefia para Assuntos Jurídicos
 
 # LEI Nº 10.826, DE 22 DE DEZEMBRO DE 2003.
 
-<!-- nota-edicao:inicio -->
-
-> **Edição histórica — Presidência da República — Planalto.** Fonte: https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm (capturada em 2026-11-04T21:30:00Z, SHA-256 da fonte `6998bdec29c630870c116b7428d884287c52007d95c3b71fd2facb4278fc2206`, SHA-256 do conteúdo sem script de proteção `d1c7227aec7a28d646b37a21da4cf144808e578b89d269251f9c524d51d46bfe`). Snapshot: `provas/federal-prioridade-5000-11999/fontes/planalto-L10826.htm.xz`. O acervo não certifica vigência.
->
-> Página oficial do Planalto. Notas, remissões, tabelas e trechos riscados da página foram preservados literalmente. Não é republicação isolada do DOU.
->
->
-> Ordinais tipográficos partidos do Planalto (`N<sup><u>o</u></sup>` / variantes com `<span>`/`&nbsp;`) foram normalizados para `Nº ` antes da conversão e da cobertura fonte→Markdown, sem reeditar o texto jurídico.
->
-> Este texto não substitui o publicado no DOU de 23.12.2003
->
-> Prova de cobertura fonte→Markdown e reconversão: `provas/federal-prioridade-5000-11999/reconciliacao-br-federal-lei-2003-12-22-10826.json`.
->
-> 1 imagem(ns) institucional(is) do cabeçalho da página foram omitidas do Markdown (brasão/logotipo sem texto jurídico).
->
-> 5 tabela(s) da fonte foram convertidas para Markdown/`<table>` no corpo.
-
-<!-- nota-edicao:fim -->
-
 Texto compilado
 
 Regulamento  Regulamento Regulamento Regulamento Regulamento

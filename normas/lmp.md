@@ -6,7 +6,7 @@ fonte_acervo: "minutei-ai/leis"
 fonte_arquivo: "https://github.com/minutei-ai/leis/blob/HEAD/federal/br-federal-lei-2006-08-07-11340.md"
 fonte_oficial: "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
 data_e_commit: "ver relatorio-montagem.json"
-provas_de_atualizacao: "2/2"
+provas_de_atualizacao: "5/5"
 aviso: "Texto informativo. Confira a vigencia na fonte oficial antes de citar em peca."
 ---
 
@@ -15,19 +15,6 @@ CÂMARA DOS DEPUTADOS
 Centro de Documentação e Informação
 
 # LEI Nº 11.340, DE 7 DE AGOSTO DE 2006
-
-<!-- nota-edicao:inicio -->
-
-> **Edição consolidada — Câmara dos Deputados — LegIn.** Fonte: https://www2.camara.leg.br/legin/fed/lei/2006/lei-11340-7-agosto-2006-545133-normaatualizada-pl.html (capturada em 2026-11-04T12:22:09Z, SHA-256 da fonte `b02420f09f0ce1a4de35f39efe44c79e4d6953a64342d2155813c7485fe92f8a`, SHA-256 do conteúdo sem script de proteção `b02420f09f0ce1a4de35f39efe44c79e4d6953a64342d2155813c7485fe92f8a`). Snapshot: `provas/nucleo-federal-beneficios-mdp/fontes/camara-lei-11340-normaatualizada.html.xz`. O acervo não certifica vigência.
->
-> Edição **norma atualizada** da Câmara dos Deputados (LegIn). Notas de alteração e remissões da página foram preservadas literalmente. Sem segunda fonte oficial nesta entrega.
->
->
-> Prova de cobertura fonte→Markdown e reconversão: `provas/nucleo-federal-beneficios-mdp/reconciliacao-br-federal-lei-2006-08-07-11340.json`.
->
-> 1 imagem(ns) institucional(is) do cabeçalho da página foram omitidas do Markdown (brasão/logotipo sem texto jurídico).
-
-<!-- nota-edicao:fim -->
 
 Cria mecanismos para coibir a violência doméstica e familiar contra a mulher, nos termos do § 8º do art. 226 da Constituição Federal, da Convenção sobre a Eliminação de Todas as Formas de Discriminação contra as Mulheres e da Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher; dispõe sobre a criação dos Juizados de Violência Doméstica e Familiar contra a Mulher; altera os Decretos-Lei nºs 3.689, de 3 de outubro de 1941 (Código de Processo Penal), e 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal); e dá outras providências (Lei Maria da Penha). (Ementa com redação dada pela Lei nº 15.212, de 19/8/2025)
 

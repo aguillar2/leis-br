@@ -18,21 +18,6 @@ Subchefia para Assuntos Jurídicos
 
 # LEI Nº 11.343, DE 23 DE AGOSTO DE 2006
 
-<!-- nota-edicao:inicio -->
-
-> **Edição histórica — Presidência da República — Planalto.** Fonte: https://www.planalto.gov.br/ccivil_03/_Ato2004-2006/2006/Lei/L11343.htm (capturada em 2026-11-04T21:30:00Z, SHA-256 da fonte `093812da628a164adc3458f8b3dc26dca8a6e35f48f34fc84ca51cc07f5e4141`, SHA-256 do conteúdo sem script de proteção `dccc342fbf9ef6f3c70400019ce358280a89e632f3ec43b97cdeee63226e3c29`). Snapshot: `provas/federal-prioridade-5000-11999/fontes/planalto-L11343.htm.xz`. O acervo não certifica vigência.
->
-> Página oficial do Planalto. Notas, remissões, tabelas e trechos riscados da página foram preservados literalmente. Não é republicação isolada do DOU.
->
->
-> Ordinais tipográficos partidos do Planalto (`N<sup><u>o</u></sup>` / variantes com `<span>`/`&nbsp;`) foram normalizados para `Nº ` antes da conversão e da cobertura fonte→Markdown, sem reeditar o texto jurídico.
->
-> Este texto não substitui o publicado no DOU de 24.8.2006
->
-> Prova de cobertura fonte→Markdown e reconversão: `provas/federal-prioridade-5000-11999/reconciliacao-br-federal-lei-2006-08-23-11343.json`.
-
-<!-- nota-edicao:fim -->
-
 Institui o Sistema Nacional de Políticas Públicas sobre Drogas - Sisnad; prescreve medidas para prevenção do uso indevido, atenção e reinserção social de usuários e dependentes de drogas; estabelece normas para repressão à produção não autorizada e ao tráfico ilícito de drogas; define crimes e dá outras providências.
 
 Não Remover

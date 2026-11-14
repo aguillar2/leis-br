@@ -6,7 +6,7 @@ fonte_acervo: "minutei-ai/leis"
 fonte_arquivo: "https://github.com/minutei-ai/leis/blob/HEAD/federal/br-federal-decreto-lei-1941-10-03-3689.md"
 fonte_oficial: "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
 data_e_commit: "ver relatorio-montagem.json"
-provas_de_atualizacao: "1/1"
+provas_de_atualizacao: "2/2"
 aviso: "Texto informativo. Confira a vigencia na fonte oficial antes de citar em peca."
 ---
 

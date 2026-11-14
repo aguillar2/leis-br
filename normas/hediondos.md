@@ -6,30 +6,13 @@ fonte_acervo: "minutei-ai/leis"
 fonte_arquivo: "https://github.com/minutei-ai/leis/blob/HEAD/federal/br-federal-lei-1990-07-25-8072.md"
 fonte_oficial: "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm"
 data_e_commit: "ver relatorio-montagem.json"
-provas_de_atualizacao: "nenhuma definida"
+provas_de_atualizacao: "1/1"
 aviso: "Texto informativo. Confira a vigencia na fonte oficial antes de citar em peca."
 ---
 
 Presidência da República Casa Civil Subchefia para Assuntos Jurídicos
 
 # LEI Nº 8.072, DE 25 DE JULHO DE 1990.
-
-<!-- nota-edicao:inicio -->
-
-> **Edição histórica — Presidência da República — Planalto.** Fonte: https://www.planalto.gov.br/ccivil_03/leis/L8072.htm (capturada em 2026-11-04T21:30:00Z, SHA-256 da fonte `3b93e4af5589b3e2aa4fe5610db12cd5b5cdc5bb794581c8df5fbdf5335f02d2`, SHA-256 do conteúdo sem script de proteção `1fd4251a5b29ff2429726c2c638085634e41c0c4c05a160067c4073b80706159`). Snapshot: `provas/federal-prioridade-5000-11999/fontes/planalto-L8072.htm.xz`. O acervo não certifica vigência.
->
-> Página oficial do Planalto. Notas, remissões, tabelas e trechos riscados da página foram preservados literalmente. Não é republicação isolada do DOU.
->
->
-> Ordinais tipográficos partidos do Planalto (`N<sup><u>o</u></sup>` / variantes com `<span>`/`&nbsp;`) foram normalizados para `Nº ` antes da conversão e da cobertura fonte→Markdown, sem reeditar o texto jurídico.
->
-> Este texto não substitui o publicado no DOU de 26.7.1990
->
-> Prova de cobertura fonte→Markdown e reconversão: `provas/federal-prioridade-5000-11999/reconciliacao-br-federal-lei-1990-07-25-8072.json`.
->
-> 1 imagem(ns) institucional(is) do cabeçalho da página foram omitidas do Markdown (brasão/logotipo sem texto jurídico).
-
-<!-- nota-edicao:fim -->
 
 Texto compilado
 
